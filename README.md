@@ -2,13 +2,15 @@
 much easier for debugging
 
 ## Build
+```
 nix build .#strace
 nix build .#file
 nix build .#yazi
 nix build .#htop
-
+```
 ## Install
 copy binary to kindle /usr/local/bin
+
 copy magic.mgc(file command dependency) to /usr/local/bin
 
 ## Shell
@@ -17,6 +19,4 @@ copy magic.mgc(file command dependency) to /usr/local/bin
 alias r="yazi"
 export MAGIC=/usr/local/bin/magic.mgc
 ```
-
-
 
